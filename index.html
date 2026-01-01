@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto p-6">
+        <div class="w-[1100px] mx-auto bg-white rounded-lg shadow-2xl">
+            <div class="flex justify-between items-center bg-gradient-to-r from-blue-600 to-purple-600 ... rounded-t-lg px-3">
+            <h1 class="text-3xl font-bold text-center  py-6  text-white text-start">&#x1F4B0 Expense Tracker</h1>
+            <button type="submit" id="Addexpense" class="text-white font-bold text-md bg-purple-500 h-11 w-52 rounded-lg shadow-3xl">&#x2728 Add Expense</button>
+            </div>
+
+            <div class="p-6 relative ">
+                <div
+                    class="hidden min-h-screen min-w-screen fixed top-0 left-0 bg-gray-100/75 justify-center items-center" id="tracker">
+                    <form class="flex flex-col gap-4 mb-6 w-[400px] h-[420px] bg-gray-50  border border-blue-200  rounded-lg">
+                        <div>
+                            <h1 class="rounded-t-lg text-center text-white text-3xl font-bold p-4 bg-gradient-to-r from-blue-500 to-purple-500 ...">Add New Expense </h1>
+                        </div>
+                        <div class="px-5">
+                            <label class="block text-sm font-medium text-gray-700 mb-2"> &#x1F4BC Expense Name</label>
+                            <input type="text" id="Ename" placeholder="e.g.,Gas,Grocery,Lunch"
+                                class="w-full px-3 py-2 border-2 border-gray-300 rounded-md focus:outline-none "
+                                required>
+                        </div>
+
+                        <div class="px-5">
+                            <label class="block text-sm font-medium text-gray-700 mb-2"> &#x1F4B8 Amount</label>
+                            <input type="number" id="Eamount" placeholder="0.00"
+                                class="w-full px-3 py-2 border-2 border-gray-300 rounded-md focus:outline-none "
+                                required>
+                        </div>
+                        <div class="px-5">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">&#128197 Date</label>
+                            <input type="date" id="Edate"
+                                class="w-full px-3 py-2 border-2 border-gray-300 rounded-md focus:outline-none "
+                                required>
+                        </div>
+                        <div class="flex gap-4 justify-center">
+                            <button class="text-center bg-gray-200 px-[70px] rounded-lg" id="Added">Cancel</button>
+                            <button type="submit" class="bg-gradient-to-r from-blue-500 to-purple-500 ... text-white py-2 px-[70px] font-medium hover:bg-blue-700 transition duration-200 rounded-md" >Add</button>
+                        </div>
+                    </form>
+                </div>
+
+
+                <div class="bg-gray-100 rounded-lg shadow-lg p-5">
+                    <h1 class="text-3xl font-bold mb-4"> &#x1F4CA Your expenses</h1>
+                    <div class="overflow-auto max-h-80">
+                        <table class="w-full border-collapse bg-gray-200 rounded-lg">
+                            <thead>
+                                <tr>
+                                    <th class="px-4 py-3 text-left font-bold text-gray-700">
+                                        &#x1F4BC Expense Name</th>
+                                    <th class="px-4 py-3 text-left font-bold text-gray-700">
+                                        &#x1F4B8 Amount</th>
+                                    <th class="px-4 py-3 text-left font-bold text-gray-700">
+                                        &#128197 Date</th>
+                                    <th class="px-4 py-3 text-center font-bold text-gray-700">
+                                        &#128295 Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="expenseTable">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
